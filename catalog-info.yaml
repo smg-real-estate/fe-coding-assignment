@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  annotations:
+    github.com/project-slug: smg-real-estate/fe-coding-assignment
+  name: fe-coding-assignment
+  description: Live frontend coding exercise built with Vue.js.
+  links:
+  - url: https://github.com/smg-real-estate/fe-coding-assignment
+    title: GitHub Repo
+    icon: github
+spec:
+  type: website
+  lifecycle: production
+  owner: rubber-ducks
