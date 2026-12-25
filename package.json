@@ -29,7 +29,7 @@
     "@babel/eslint-parser": "8.1.8",
     "eslint": "10.17.0",
     "eslint-plugin-prettier": "5.5.7",
-    "eslint-plugin-vue": "10.13.0",
+    "eslint-plugin-vue": "10.14.0",
     "prettier": "3.10.3",
     "vue-template-compiler": "2.7.16"
   }
