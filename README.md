@@ -9,6 +9,7 @@ Everything (well, almost) is allowed - googling, using StackOverflow, external l
 The only thing we require is that while you go through the exercise you also narrate your thoughts - what do you think the problem is, how are you planning to approach things, etc. 
 
 ## Running the app
+Use Node.js 24 LTS and Yarn Classic.
 
 `yarn install && yarn serve`
 
